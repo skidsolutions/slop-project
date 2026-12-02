@@ -9,7 +9,7 @@
 ---
 
 <p align="center">
-  <a href="https://discord.gg/AEwatvnvSf">https://discord.gg/skidsolutions</a>
+  <a href="https://discord.gg/skidsolutions">https://discord.gg/skidsolutions</a>
 </p>
 
 <p align="center">
